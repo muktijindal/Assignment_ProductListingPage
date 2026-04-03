@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { fetchProductById } from "../../services/api";
+import { fetchProductById } from "../../../services/api";
 import { IndianRupee } from 'lucide-react';
 
 export default async function ProductDetail({ params }) {
