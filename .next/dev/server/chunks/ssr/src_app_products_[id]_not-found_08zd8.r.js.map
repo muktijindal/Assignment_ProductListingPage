@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/mukti/Desktop/Assignment1/src/app/products/%5Bid%5D/not-found.js"],"sourcesContent":["export default function NotFound() {\n    return <div>404 - Page Not Found</div>\n  }"],"names":["NotFound"],"mappings":";;;;;;AAAe,SAASA;IACpB,qBAAO,8OAAC;kBAAI;;;;;;AACd"}}]
+}

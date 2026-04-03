@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/mukti/Desktop/Assignment1/src/app/error.js"],"sourcesContent":["'use client' \n \nimport { useEffect } from 'react'\n \nexport default function ErrorPage({ error, unstable_retry }) {\n  useEffect(() => {\n    console.error(error)\n  }, [error])\n \n  return (\n    <div>\n      <h2>Something went wrong!</h2>\n      <button\n        onClick={\n          () => unstable_retry()\n        }\n      >\n        Try again\n      </button>\n    </div>\n  )\n}"],"names":["ErrorPage","error","unstable_retry","console","onClick"],"mappings":";;;;;AAEA;AAFA;;;AAIe,SAASA,UAAU,EAAEC,KAAK,EAAEC,cAAc,EAAE;IACzD,IAAA,kNAAS,EAAC;QACRC,QAAQF,KAAK,CAACA;IAChB,GAAG;QAACA;KAAM;IAEV,qBACE,8OAAC;;0BACC,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;gBACCG,SACE,IAAMF;0BAET;;;;;;;;;;;;AAKP"}}]
+}
